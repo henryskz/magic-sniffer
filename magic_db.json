@@ -1,0 +1,80 @@
+{
+  "jpg": {
+    "extensions": [".jpg", ".jpeg"],
+    "signatures": [
+      { "offset": 0, "hex": "FFD8FF" }
+    ]
+  },
+  "png": {
+    "extensions": [".png"],
+    "signatures": [
+      { "offset": 0, "hex": "89504E470D0A1A0A" }
+    ]
+  },
+  "gif": {
+    "extensions": [".gif"],
+    "signatures": [
+      { "offset": 0, "hex": "474946383761" },
+      { "offset": 0, "hex": "474946383961" }
+    ]
+  },
+  "pdf": {
+    "extensions": [".pdf"],
+    "signatures": [
+      { "offset": 0, "hex": "25504446" }
+    ]
+  },
+  "zip": {
+    "extensions": [".zip", ".docx", ".xlsx", ".pptx", ".jar", ".apk"],
+    "signatures": [
+      { "offset": 0, "hex": "504B0304" },
+      { "offset": 0, "hex": "504B0506" },
+      { "offset": 0, "hex": "504B0708" }
+    ]
+  },
+  "7z": {
+    "extensions": [".7z"],
+    "signatures": [
+      { "offset": 0, "hex": "377ABCAF271C" }
+    ]
+  },
+  "rar": {
+    "extensions": [".rar"],
+    "signatures": [
+      { "offset": 0, "hex": "526172211A0700" },
+      { "offset": 0, "hex": "526172211A070100" }
+    ]
+  },
+  "gz": {
+    "extensions": [".gz"],
+    "signatures": [
+      { "offset": 0, "hex": "1F8B" }
+    ]
+  },
+  "mp3": {
+    "extensions": [".mp3"],
+    "signatures": [
+      { "offset": 0, "hex": "494433" }
+    ]
+  },
+  "mp4": {
+    "extensions": [".mp4", ".m4v", ".m4a"],
+    "signatures": [
+      { "offset": 4, "hex": "6674797069736F6D" },
+      { "offset": 4, "hex": "667479704D534E56" },
+      { "offset": 4, "hex": "667479706D703432" }
+    ]
+  },
+  "exe_pe": {
+    "extensions": [".exe", ".dll"],
+    "signatures": [
+      { "offset": 0, "hex": "4D5A" }
+    ]
+  },
+  "elf": {
+    "extensions": [""],
+    "signatures": [
+      { "offset": 0, "hex": "7F454C46" }
+    ]
+  }
+}
